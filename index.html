@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bean &amp; Bloom Café — Small-Batch Roastery &amp; Slow Bar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Live Happy Hour Ticker -->
+  <div class="offer-strip">
+    <span><strong>Happy Hours Today (4:00 PM – 6:00 PM):</strong> 20% off all pour-overs &amp; sourdough bakes</span>
+    <a href="#events">See tonight's events &rarr;</a>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#" class="brand">
+        <span class="brand-mark">B&amp;B</span>
+        <div>
+          <strong>Bean &amp; Bloom</strong>
+          <small>Roastery &amp; Café · Est. 2021</small>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#customizer">Build Your Cup</a>
+        <a href="#reservations">Reserve a Table</a>
+        <a href="#loyalty">Bloom Club</a>
+        <a href="#events">Events</a>
+      </nav>
+      <a href="#visit-slip" class="btn btn-dark btn-sm">My Visit Slip (<span id="nav-slip-count">1</span>)</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Single-Origin Chikmagalur &amp; Coorg Beans</span>
+        <h1>Slow mornings, custom brews, and your corner table waiting.</h1>
+        <p>
+          Skip the counter queue. Dial in your exact roast, milk, and flavour notes, pick a sunlit window seat before you step out, and earn stamps on every visit.
+        </p>
+        <div class="hero-actions">
+          <a href="#customizer" class="btn btn-primary">Customize Your Drink</a>
+          <a href="#reservations" class="btn btn-outline">Check Open Tables</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>Open Daily</strong><span>8:00 AM – 10:30 PM</span></div>
+          <div><strong>Wi-Fi &amp; Plugs</strong><span>Every window &amp; booth seat</span></div>
+          <div><strong>Fresh Bakes</strong><span>Out of the oven at 9 AM &amp; 4 PM</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="photo-card">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80" alt="Freshly poured latte art on a wooden cafe table" />
+          <div class="cutout-tag">
+            <span>House Signature</span>
+            <strong>Cardamom Jaggery Cortado · ₹190</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Module 1: Interactive Coffee Customizer -->
+  <section id="customizer" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">01 · Barista Station</span>
+          <h2>Build your cup to order</h2>
+        </div>
+        <p>Select size, milk base, and house syrup—price and brew specs update live.</p>
+      </div>
+
+      <div class="customizer-grid">
+        <!-- Left Controls -->
+        <div class="paper-card controls-panel">
+          <div class="control-group">
+            <label>1. Base Brew</label>
+            <div class="pill-row" id="base-options">
+              <button type="button" class="pill active" data-name="Flat White" data-price="180">Flat White · ₹180</button>
+              <button type="button" class="pill" data-name="Iced Pour-Over" data-price="200">Iced Pour-Over · ₹200</button>
+              <button type="button" class="pill" data-name="Classic Cappuccino" data-price="170">Cappuccino · ₹170</button>
+              <button type="button" class="pill" data-name="Spanish Latte" data-price="210">Spanish Latte · ₹210</button>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <label>2. Cup Size</label>
+            <div class="pill-row" id="size-options">
+              <button type="button" class="pill active" data-size="Small (240 ml)" data-scale="0.88" data-price="0">Small · +₹0</button>
+              <button type="button" class="pill" data-size="Medium (330 ml)" data-scale="1.0" data-price="30">Medium · +₹30</button>
+              <button type="button" class="pill" data-size="Large (420 ml)" data-scale="1.12" data-price="60">Large · +₹60</button>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <label>3. Milk Choice</label>
+            <div class="pill-row" id="milk-options">
+              <button type="button" class="pill active" data-milk="Farm Whole Milk" data-price="0">Regular Dairy · +₹0</button>
+              <button type="button" class="pill" data-milk="Barista Oat Milk" data-price="40">Oat Milk · +₹40</button>
+              <button type="button" class="pill" data-milk="Roasted Almond Milk" data-price="45">Almond Milk · +₹45</button>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <label>4. House Flavour Infusion</label>
+            <div class="pill-row" id="flavour-options">
+              <button type="button" class="pill active" data-flavour="No Syrup (Pure Roast)" data-price="0">None · +₹0</button>
+              <button type="button" class="pill" data-flavour="Madagascar Vanilla" data-price="25">Vanilla · +₹25</button>
+              <button type="button" class="pill" data-flavour="Salted Caramel" data-price="30">Salted Caramel · +₹30</button>
+              <button type="button" class="pill" data-flavour="Roasted Hazelnut" data-price="30">Hazelnut · +₹30</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Live Cup & Ticket -->
+        <div class="paper-card preview-panel">
+          <div class="cup-stage">
+            <div class="cup-graphic" id="cup-graphic">
+              <div class="cup-lid"></div>
+              <div class="cup-sleeve">
+                <span class="sleeve-logo">BEAN &amp; BLOOM</span>
+                <strong id="sleeve-drink">Flat White</strong>
+                <small id="sleeve-notes">Small · Regular Dairy</small>
+              </div>
+              <div class="cup-body"></div>
+            </div>
+          </div>
+
+          <div class="ticket-summary">
+            <div class="ticket-row">
+              <span>Selected Drink</span>
+              <strong id="summary-title">Flat White (Small (240 ml))</strong>
+            </div>
+            <div class="ticket-row">
+              <span>Customizations</span>
+              <span id="summary-sub">Farm Whole Milk · No Syrup (Pure Roast)</span>
+            </div>
+            <div class="ticket-divider"></div>
+            <div class="ticket-total">
+              <div>
+                <small>Total Payable at Café</small>
+                <div class="price-display" id="live-price">₹180</div>
+              </div>
+              <button type="button" id="add-drink-btn" class="btn btn-primary">Add to Visit Slip</button>
+            </div>
+            <p class="feedback-msg" id="drink-feedback"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Module 2: Visual Table Reservation -->
+  <section id="reservations" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">02 · Floor Plan</span>
+          <h2>Pick your exact spot on the floor</h2>
+        </div>
+        <p>Tap an open table on the floor map, choose your day and slot, and lock it in.</p>
+      </div>
+
+      <div class="reservation-grid">
+        <!-- Interactive Floor Map -->
+        <div class="paper-card floor-card">
+          <div class="floor-legend">
+            <span><i class="dot dot-open"></i> Available</span>
+            <span><i class="dot dot-selected"></i> Your Pick</span>
+            <span><i class="dot dot-taken"></i> Reserved (X)</span>
+          </div>
+
+          <div class="floor-map">
+            <div class="window-wall">SUNLIT STREET WINDOW</div>
+            <div class="tables-grid" id="tables-grid">
+              <!-- Populated by JS -->
+            </div>
+            <div class="espresso-bar">ESPRESSO BAR &amp; PASTRY COUNTER</div>
+          </div>
+        </div>
+
+        <!-- Booking Form -->
+        <div class="paper-card booking-panel">
+          <h3>Reservation Details</h3>
+          <div class="selected-seat-box">
+            <span>Selected Table</span>
+            <strong id="selected-seat-label">W1 · Window Table (2 Seats)</strong>
+          </div>
+
+          <div class="control-group">
+            <label>Choose Day</label>
+            <div class="pill-row" id="day-options">
+              <button type="button" class="pill active" data-day="Friday">Fri</button>
+              <button type="button" class="pill" data-day="Saturday">Sat</button>
+              <button type="button" class="pill" data-day="Sunday">Sun</button>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <label>Time Slot</label>
+            <div class="pill-row" id="slot-options">
+              <button type="button" class="pill" data-slot="11:00 AM">11:00 AM</button>
+              <button type="button" class="pill active" data-slot="4:00 PM">4:00 PM</button>
+              <button type="button" class="pill" data-slot="5:30 PM">5:30 PM</button>
+              <button type="button" class="pill" data-slot="7:00 PM">7:00 PM</button>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <label for="guest-name">Your Name</label>
+            <input type="text" id="guest-name" class="text-input" placeholder="e.g., Ujjwal" value="Ujjwal" />
+          </div>
+
+          <button type="button" id="reserve-table-btn" class="btn btn-dark btn-full">Reserve Table</button>
+          <p class="feedback-msg" id="table-feedback"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Module 3: Loyalty Rewards System -->
+  <section id="loyalty" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">03 · Bloom Rewards</span>
+          <h2>Every cup brings a free pour closer</h2>
+        </div>
+        <p>Earn <strong>+30 pts</strong> per café order or check-in. Redeem at 150 pts.</p>
+      </div>
+
+      <div class="paper-card loyalty-card">
+        <div class="loyalty-top">
+          <div>
+            <span class="badge-green">Active Member Card</span>
+            <h3 class="points-headline"><span id="points-count">120</span> pts</h3>
+            <p id="points-status">Just <strong>30 pts</strong> away from a Free Cappuccino!</p>
+          </div>
+          <div class="loyalty-actions">
+            <button type="button" id="earn-visit-btn" class="btn btn-outline">+ Log Café Visit (+30 pts)</button>
+            <button type="button" id="redeem-btn" class="btn btn-primary" disabled>Redeem Free Cappuccino (150 pts)</button>
+          </div>
+        </div>
+
+        <div class="progress-track">
+          <div class="progress-fill" id="points-bar" style="width: 80%;"></div>
+        </div>
+
+        <div class="stamps-row" id="stamps-row">
+          <div class="stamp earned">Visit 1<br /><small>+30</small></div>
+          <div class="stamp earned">Visit 2<br /><small>+30</small></div>
+          <div class="stamp earned">Visit 3<br /><small>+30</small></div>
+          <div class="stamp earned">Visit 4<br /><small>+30</small></div>
+          <div class="stamp" id="fifth-stamp">Visit 5<br /><small>Free Cup</small></div>
+        </div>
+        <p class="feedback-msg" id="loyalty-feedback"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Module 4: Events & Live Offers -->
+  <section id="events" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">04 · Community Table</span>
+          <h2>This week at Bean &amp; Bloom</h2>
+        </div>
+        <p>Limited seating per session. Tap RSVP to hold your spot.</p>
+      </div>
+
+      <div class="events-grid">
+        <article class="paper-card event-card">
+          <div class="event-date">FRIDAY · 7:30 PM</div>
+          <h3>Acoustic Open Mic Night</h3>
+          <p>Unplugged indie sets, warm fairy lights, and complimentary cinnamon cookies for performers and guests.</p>
+          <div class="event-footer">
+            <span class="seats-left" id="seats-event-1">9 spots left</span>
+            <button type="button" class="btn btn-outline btn-sm rsvp-btn" data-event="Acoustic Open Mic Night" data-target="seats-event-1" data-count="9">RSVP</button>
+          </div>
+        </article>
+
+        <article class="paper-card event-card">
+          <div class="event-date">SATURDAY · 11:00 AM</div>
+          <h3>Hands-On Latte Art Workshop</h3>
+          <p>Learn micro-foam steaming and pour your own rosetta &amp; tulip with our head barista. Beans included.</p>
+          <div class="event-footer">
+            <span class="seats-left" id="seats-event-2">5 spots left</span>
+            <button type="button" class="btn btn-outline btn-sm rsvp-btn" data-event="Latte Art Workshop" data-target="seats-event-2" data-count="5">RSVP</button>
+          </div>
+        </article>
+
+        <article class="paper-card event-card">
+          <div class="event-date">SUNDAY · 4:30 PM</div>
+          <h3>Manual Pour-Over &amp; Cupping</h3>
+          <p>Taste three experimental Chikmagalur micro-lots brewed on V60, Chemex, and AeroPress side by side.</p>
+          <div class="event-footer">
+            <span class="seats-left" id="seats-event-3">7 spots left</span>
+            <button type="button" class="btn btn-outline btn-sm rsvp-btn" data-event="Manual Pour-Over & Cupping" data-target="seats-event-3" data-count="7">RSVP</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Unified "Plan My Visit" Summary Slip -->
+  <section id="visit-slip" class="section">
+    <div class="container">
+      <div class="paper-card slip-card">
+        <div class="slip-header">
+          <div>
+            <span class="eyebrow">Ready Before You Arrive</span>
+            <h2>Your Bean &amp; Bloom Visit Slip</h2>
+          </div>
+          <span class="slip-code" id="slip-code">#BB-4092</span>
+        </div>
+
+        <div class="slip-grid">
+          <div class="slip-item">
+            <small>Custom Order</small>
+            <strong id="slip-drink">Flat White · Small (240 ml) — ₹180</strong>
+          </div>
+          <div class="slip-item">
+            <small>Reserved Table</small>
+            <strong id="slip-table">Not reserved yet — pick a table above</strong>
+          </div>
+          <div class="slip-item">
+            <small>Bloom Club Balance</small>
+            <strong id="slip-points">120 pts (30 pts to Free Cappuccino)</strong>
+          </div>
+          <div class="slip-item">
+            <small>Event RSVPs</small>
+            <strong id="slip-events">None selected yet</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p><strong>Bean &amp; Bloom Café</strong> · Sector 62 High Street · Freshly roasted every Tuesday &amp; Friday.</p>
+      <p>Built with clean HTML, CSS &amp; Vanilla JS.</p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+
+  <script src="cafejs/script.js"></script>
+</body>
+</html>
